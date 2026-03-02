@@ -1,0 +1,12 @@
+build/
+bin/
+*.o
+*.a
+*.so
+
+Server
+
+users.json
+
+.vscode/
+.idea/
